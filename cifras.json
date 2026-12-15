@@ -1,0 +1,15 @@
+{
+  "origen": "Catedral de Morelia",
+  "destino": "Estadio Morelos",
+  "ruta_km": 4.32093,
+  "ruta_km_astar": 4.32093,
+  "calles_dijkstra": 23560,
+  "calles_astar": 1668,
+  "nodos_dijkstra": 10618,
+  "nodos_astar": 817,
+  "cociente_calles": 14.124700239808153,
+  "ms_dijkstra": 30.03675100626424,
+  "ms_astar": 3.3692040015012026,
+  "nodos_grafo": 64115,
+  "aristas_grafo": 77782
+}
