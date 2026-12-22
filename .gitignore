@@ -1,2 +1,7 @@
 __pycache__/
 *.pyc
+SPEC.md
+frame-t*.png
+render-v200.log
+eventos-v200.wav
+dijkstra-vs-astar-9x16-v200-sin-musica.mp4
