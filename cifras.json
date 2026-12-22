@@ -8,8 +8,8 @@
   "nodos_dijkstra": 10618,
   "nodos_astar": 817,
   "cociente_calles": 14.124700239808153,
-  "ms_dijkstra": 30.03675100626424,
-  "ms_astar": 3.3692040015012026,
+  "ms_dijkstra": 25.226940982975066,
+  "ms_astar": 2.28767900262028,
   "nodos_grafo": 64115,
   "aristas_grafo": 77782
 }
